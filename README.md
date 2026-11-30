@@ -96,7 +96,7 @@ Start the dashboard:
 python -m src.dashboard.app
 ```
 
-Open `http://127.0.0.1:8050` in your browser.
+Open `https://demandiq-ai.onrender.com/` in your browser.
 
 ### Testing
 
